@@ -12,25 +12,26 @@ Managed, always-on **PostgreSQL 18**, **MongoDB 8**, and Redis-compatible **Valk
 
 | Engine | Endpoint | Notes |
 | --- | --- | --- |
-| **PostgreSQL 18** | `db.pilotdb.dev:6543` (transaction) / `:5452` (session) | TLS required (`sslmode=require`), isolated DB & role |
+| **PostgreSQL 18** | `db.pilotdb.dev:6543` (transaction) / `:5452` (session) | Connection-pooled via **PilotPool**, TLS required (`sslmode=require`), isolated DB & role, optional `pgvector` & `PostGIS` |
 | **MongoDB 8** | `db.pilotdb.dev:27017` | Single-node `rs0` replica set over TLS |
 | **Valkey 8** | `db.pilotdb.dev:6380` (`rediss://`) | Redis-compatible, persistent volume, `noeviction` |
 
 ## Plans
 
-All plans stay awake 24/7 — no cold starts or auto-pausing. Add Valkey on any tier for **50% off** (`1.5x` total). Optional automated backups are `+10%`.
+All plans stay awake 24/7 — no cold starts or auto-pausing. **Daily backups are included on every plan** at no extra charge (latest 7 successful backups per database, plus weekly automated server restore verification). Add Valkey at database creation on any tier for **50% off** (`1.5x` total).
 
-| Tier | Price | Postgres | MongoDB | Valkey |
-| --- | --- | --- | --- | --- |
-| **Base** | `$12/yr` (`$1/mo`) | 200 MB · 2 pool / 2 clients | 100 MB | 64 MB |
-| **Up 1** | `$3/mo` (`$30/yr`) | 2 GB · 4 pool / 10 clients | 2 GB | 512 MB |
-| **Up 2** | `$8/mo` (`$79.99/yr`) | 10 GB · 8 pool / 24 clients | 10 GB | 2 GB |
+| Tier | Price | Postgres | MongoDB | Valkey | DB + Valkey Bundle |
+| --- | --- | --- | --- | --- | --- |
+| **Base** | `$12/yr` (`$1/mo`, billed annually) | 200 MB · 2 pool / 2 clients | 100 MB | 64 MB RAM | `$18/yr` |
+| **Up 1** | `$9/qtr` (billed quarterly) or `$30/yr` | 2 GB · 4 pool / 10 clients | 2 GB | 256 MB RAM | `$13.50/qtr` or `$45/yr` |
+| **Up 2** | `$8/mo` or `$79.99/yr` | 10 GB · 12 pool / 24 clients | 10 GB | 1 GB RAM | `$12/mo` or `$119.99/yr` |
 
-Your first Base database includes a **14-day free trial** with no credit card required.
+- **Extensions + 2x Storage Pack (Base Postgres, opt-in):** `$18/yr` (`+$6/yr`, or `$24/yr` bundled with 64 MB Valkey) doubles Base Postgres storage to **400 MB** and unlocks `pgvector` and `PostGIS`. Included at no extra cost on **Up 1** and **Up 2**.
+- **Trial & Access:** Invite-only early access ([request access](https://pilotdb.dev/request-access)). Your first standalone Base database includes a **7-day free trial** with no credit card required (3-day backup retention if unsubscribed; bundles have no free trial). Paid plans carry a 14-day refund policy.
 
 ## AI Agent Integration (MCP)
 
-Provision and inspect databases directly from coding agents over Streamable HTTP MCP:
+Provision, import, and inspect databases directly from coding agents over Streamable HTTP MCP (browser OAuth 2.1 or `pdb_...` API keys):
 
 - **MCP endpoint:** `https://pilotdb.dev/api/mcp`
 - **Agent spec:** [pilotdb.dev/agents.txt](https://pilotdb.dev/agents.txt) · [pilotdb.dev/llms.txt](https://pilotdb.dev/llms.txt)
