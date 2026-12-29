@@ -22,12 +22,12 @@ All plans stay awake 24/7 — no cold starts or auto-pausing. **Daily backups ar
 
 | Tier | Price | Postgres | MongoDB | Valkey | DB + Valkey Bundle |
 | --- | --- | --- | --- | --- | --- |
-| **Base** | `$12/yr` (`$1/mo`, billed annually) | 200 MB · 2 pool / 2 clients | 100 MB | 64 MB RAM | `$18/yr` |
-| **Up 1** | `$9/qtr` (billed quarterly) or `$30/yr` | 2 GB · 4 pool / 10 clients | 2 GB | 256 MB RAM | `$13.50/qtr` or `$45/yr` |
-| **Up 2** | `$8/mo` or `$79.99/yr` | 10 GB · 12 pool / 24 clients | 10 GB | 1 GB RAM | `$12/mo` or `$119.99/yr` |
+| **Launch** | `$12/yr` (`$1/mo`, billed annually) | 64 MB · 2 pool / 10 clients | 64 MB | 64 MB RAM | `$18/yr` |
+| **Growth** | `$9/qtr` (billed quarterly) or `$30/yr` | 1 GB · 4 pool / 24 clients | 1 GB | 256 MB RAM | `$13.50/qtr` or `$45/yr` |
+| **Scale** | `$8/mo` or `$79.99/yr` | 10 GB · 12 pool / 60 clients | 10 GB | 1 GB RAM | `$12/mo` or `$119.99/yr` |
 
-- **Extensions + 2x Storage Pack (Base Postgres, opt-in):** `$18/yr` (`+$6/yr`, or `$24/yr` bundled with 64 MB Valkey) doubles Base Postgres storage to **400 MB** and unlocks `pgvector` and `PostGIS`. Included at no extra cost on **Up 1** and **Up 2**.
-- **Trial & Access:** Invite-only early access ([request access](https://pilotdb.dev/request-access)). Your first standalone Base database includes a **7-day free trial** with no credit card required (3-day backup retention if unsubscribed; bundles have no free trial). Paid plans carry a 14-day refund policy.
+- **Extensions + 2x Storage Pack (Launch Postgres, opt-in):** `$18/yr` (`+$6/yr`, or `$24/yr` bundled with 64 MB Valkey) doubles Launch Postgres storage to **128 MB** and unlocks `pgvector` and `PostGIS`. Included at no extra cost on **Growth** and **Scale**.
+- **Free trial:** Sign-up is open to everyone at [pilotdb.dev](https://pilotdb.dev). Your first standalone Launch database includes a **7-day free trial** with no credit card required (3-day backup retention if an unsubscribed trial ends). Bundles have no free trial. Paid plans carry a 14-day refund policy.
 
 ## AI Agent Integration (MCP)
 
